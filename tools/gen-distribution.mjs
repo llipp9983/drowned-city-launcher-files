@@ -7,7 +7,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const MC = '26.3', LOADER = '0.20.1', PACK = '1.0.1', TAG = 'mods-v1'
+const MC = '26.3', LOADER = '0.20.1', PACK = '1.0.2', TAG = 'mods-v1'
 const REPO = 'llipp9983/drowned-city-launcher-files'
 const local = process.argv[2] === '--local' ? `http://127.0.0.1:${process.argv[3]}` : null
 const out = local ? process.argv[4] : join(root, 'distribution.json')
