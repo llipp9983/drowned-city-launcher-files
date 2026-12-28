@@ -7,7 +7,7 @@
       "name": "Drowned City: Last Harbor",
       "description": "가라앉은 도시와 마지막 항구",
       "icon": "https://raw.githubusercontent.com/llipp9983/drowned-city-launcher-files/main/icon.png",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "address": "",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -478,17 +478,59 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-Client:1.11.0@jar",
-          "name": "DrownedCity-Client",
+          "id": "drownedcity.mods:DrownedCity-Combat-Client:1.0.0@jar",
+          "name": "DrownedCity-Combat-Client",
           "type": "FabricMod",
           "required": {
             "value": true,
             "def": true
           },
           "artifact": {
-            "size": 230558,
-            "MD5": "61d7c6c52249989013186ddf807980c4",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Client-1.11.0.jar"
+            "size": 15208,
+            "MD5": "47309780dc6353708f8c7d25f7d5d52d",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Combat-Client-1.0.0.jar"
+          }
+        },
+        {
+          "id": "drownedcity.mods:DrownedCity-Core-Client:1.0.0@jar",
+          "name": "DrownedCity-Core-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 36047,
+            "MD5": "6a1d5a56c58eea7dc5137debdf4ad64d",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Core-Client-1.0.0.jar"
+          }
+        },
+        {
+          "id": "drownedcity.mods:DrownedCity-UI-Client:1.0.0@jar",
+          "name": "DrownedCity-UI-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 73318,
+            "MD5": "65ab98ab43599b572684aca11e1e8deb",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-UI-Client-1.0.0.jar"
+          }
+        },
+        {
+          "id": "drownedcity.mods:DrownedCity-World-Client:1.0.0@jar",
+          "name": "DrownedCity-World-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 129872,
+            "MD5": "de0cb63ace09b8e9d4c7840e70665abb",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-World-Client-1.0.0.jar"
           }
         }
       ]
