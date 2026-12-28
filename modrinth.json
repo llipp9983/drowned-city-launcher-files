@@ -19,5 +19,12 @@
     "version": "1.12.3",
     "required": false,
     "sha1": "49a06bbc38247351712248fcca0609e3e408a7aa"
+  },
+  {
+    "name": "simple-voice-chat",
+    "title": "Simple Voice Chat (음성)",
+    "version": "2.6.28",
+    "required": true,
+    "sha1": "e61125ab74c9e7fc9b00ed7e585508710516e623"
   }
 ]

@@ -7,7 +7,7 @@
       "name": "Drowned City: Last Harbor",
       "description": "가라앉은 도시와 마지막 항구",
       "icon": "https://raw.githubusercontent.com/llipp9983/drowned-city-launcher-files/main/icon.png",
-      "version": "1.0.20",
+      "version": "1.0.21",
       "address": "",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -139,6 +139,20 @@
             "size": 3233440,
             "MD5": "59408305f4934ac4ee302babfd714a16",
             "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar"
+          }
+        },
+        {
+          "id": "modrinth.mods:simple-voice-chat:2.6.28@jar",
+          "name": "Simple Voice Chat (음성)",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 5611486,
+            "MD5": "65b6f63b1427c23b221372a266e7cd02",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar"
           }
         },
         {
@@ -478,7 +492,7 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-Combat-Client:1.3.0@jar",
+          "id": "drownedcity.mods:DrownedCity-Combat-Client:1.3.1@jar",
           "name": "DrownedCity-Combat-Client",
           "type": "FabricMod",
           "required": {
@@ -486,9 +500,9 @@
             "def": true
           },
           "artifact": {
-            "size": 129743,
-            "MD5": "75e87dcd56b9a5153aeed1e433c1e458",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Combat-Client-1.3.0.jar"
+            "size": 130033,
+            "MD5": "09715bd4f5fa8dbb107fbe9944881521",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Combat-Client-1.3.1.jar"
           }
         },
         {
@@ -520,7 +534,7 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-Models-Client:1.2.0@jar",
+          "id": "drownedcity.mods:DrownedCity-Models-Client:1.2.1@jar",
           "name": "DrownedCity-Models-Client",
           "type": "FabricMod",
           "required": {
@@ -528,9 +542,9 @@
             "def": true
           },
           "artifact": {
-            "size": 53567,
-            "MD5": "1ec7c4d9f7bbd338f3df0cfa4ff24f22",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Models-Client-1.2.0.jar"
+            "size": 53844,
+            "MD5": "81e0c48cb694cbe1a35b781123d89bcf",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Models-Client-1.2.1.jar"
           }
         },
         {
@@ -548,7 +562,7 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-UI-Client:1.2.0@jar",
+          "id": "drownedcity.mods:DrownedCity-UI-Client:1.3.0@jar",
           "name": "DrownedCity-UI-Client",
           "type": "FabricMod",
           "required": {
@@ -556,9 +570,23 @@
             "def": true
           },
           "artifact": {
-            "size": 78445,
-            "MD5": "a453edd2e3961554ac765c5262b25e74",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-UI-Client-1.2.0.jar"
+            "size": 111338,
+            "MD5": "e0418cbd190ebee65d8f1828cf0e6461",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-UI-Client-1.3.0.jar"
+          }
+        },
+        {
+          "id": "drownedcity.mods:DrownedCity-Voice-Client:1.0.0@jar",
+          "name": "DrownedCity-Voice-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 11336,
+            "MD5": "fda6aabd7ab638f71c1a016cc4168ec7",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Voice-Client-1.0.0.jar"
           }
         },
         {
