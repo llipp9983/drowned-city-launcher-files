@@ -7,7 +7,7 @@
       "name": "Drowned City: Last Harbor",
       "description": "가라앉은 도시와 마지막 항구",
       "icon": "https://raw.githubusercontent.com/llipp9983/drowned-city-launcher-files/main/icon.png",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "address": "",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -548,7 +548,7 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-Money-Client:1.1.0@jar",
+          "id": "drownedcity.mods:DrownedCity-Money-Client:1.1.1@jar",
           "name": "DrownedCity-Money-Client",
           "type": "FabricMod",
           "required": {
@@ -556,9 +556,9 @@
             "def": true
           },
           "artifact": {
-            "size": 80981,
-            "MD5": "05b1c72fe5abedec60d471267009cfcd",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Money-Client-1.1.0.jar"
+            "size": 81295,
+            "MD5": "7ba678d250cf51e44ce5446d0f55846a",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Money-Client-1.1.1.jar"
           }
         },
         {
