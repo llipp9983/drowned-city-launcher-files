@@ -26,5 +26,19 @@
     "version": "2.6.28",
     "required": true,
     "sha1": "e61125ab74c9e7fc9b00ed7e585508710516e623"
+  },
+  {
+    "name": "presence-footsteps",
+    "title": "Presence Footsteps (발소리)",
+    "version": "1.15.0",
+    "required": true,
+    "sha1": "d9b01d75484287ad0fb222b8fc1d8a510d74d688"
+  },
+  {
+    "name": "sound-physics-remastered",
+    "title": "Sound Physics Remastered (벽과 울림)",
+    "version": "1.5.5",
+    "required": true,
+    "sha1": "10720a0e64351341afced0dbb07cbcda6fb6ec10"
   }
 ]
