@@ -7,7 +7,7 @@
       "name": "Drowned City: Last Harbor",
       "description": "가라앉은 도시와 마지막 항구",
       "icon": "https://raw.githubusercontent.com/llipp9983/drowned-city-launcher-files/main/icon.png",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "address": "",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -688,6 +688,20 @@
           }
         },
         {
+          "id": "drownedcity.mods:DrownedCity-Rain-Client:1.0.0@jar",
+          "name": "DrownedCity-Rain-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 21562,
+            "MD5": "6e8249b4aafd72401f736b54211a0e68",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Rain-Client-1.0.0.jar"
+          }
+        },
+        {
           "id": "drownedcity.mods:DrownedCity-Range-Client:1.1.0@jar",
           "name": "DrownedCity-Range-Client",
           "type": "FabricMod",
@@ -713,6 +727,20 @@
             "size": 57452,
             "MD5": "95655e75c6fec1479a79980ea9ec29b0",
             "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Sell-Client-1.1.0.jar"
+          }
+        },
+        {
+          "id": "drownedcity.mods:DrownedCity-Sound-Client:1.0.0@jar",
+          "name": "DrownedCity-Sound-Client",
+          "type": "FabricMod",
+          "required": {
+            "value": true,
+            "def": true
+          },
+          "artifact": {
+            "size": 57312,
+            "MD5": "7def4d472585b507abe7485a2194a8be",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Sound-Client-1.0.0.jar"
           }
         },
         {
