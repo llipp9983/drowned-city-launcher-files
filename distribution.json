@@ -772,20 +772,6 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-World-Client:1.6.0@jar",
-          "name": "DrownedCity-World-Client",
-          "type": "FabricMod",
-          "required": {
-            "value": true,
-            "def": true
-          },
-          "artifact": {
-            "size": 1404385,
-            "MD5": "4fca5d3e3ce9950117fed00f35bf5e81",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-World-Client-1.6.0.jar"
-          }
-        },
-        {
           "id": "drownedcity.mods:DrownedCity-World-Client:1.6.1@jar",
           "name": "DrownedCity-World-Client",
           "type": "FabricMod",
