@@ -7,7 +7,7 @@
       "name": "Drowned City: Last Harbor",
       "description": "가라앉은 도시와 마지막 항구",
       "icon": "https://raw.githubusercontent.com/llipp9983/drowned-city-launcher-files/main/icon.png",
-      "version": "1.0.49",
+      "version": "1.0.50",
       "address": "",
       "minecraftVersion": "26.3",
       "mainServer": true,
@@ -520,7 +520,7 @@
           }
         },
         {
-          "id": "drownedcity.mods:DrownedCity-Client:1.20.0@jar",
+          "id": "drownedcity.mods:DrownedCity-Client:1.21.0@jar",
           "name": "DrownedCity-Client",
           "type": "FabricMod",
           "required": {
@@ -528,9 +528,9 @@
             "def": true
           },
           "artifact": {
-            "size": 2709702,
-            "MD5": "1aa344ddce8b65b676d52a0d18258ffe",
-            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Client-1.20.0.jar"
+            "size": 2882255,
+            "MD5": "1cfb22f2a17a4d896d6562340534d24f",
+            "url": "https://github.com/llipp9983/drowned-city-launcher-files/releases/download/mods-v1/DrownedCity-Client-1.21.0.jar"
           }
         }
       ]
